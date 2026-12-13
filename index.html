@@ -446,7 +446,7 @@ const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.targ
 document.querySelectorAll('.reveal').forEach(el=>io.observe(el));
 
 /* form → email (Web3Forms) */
-const FORM_KEY="WEB3FORMS_ACCESS_KEY"; // מפתח מ-web3forms.com
+const FORM_KEY="bad638ad-5d30-467f-9898-f55c44c48bb1"; // מפתח מ-web3forms.com
 document.getElementById('form').addEventListener('submit',async e=>{
   e.preventDefault();const f=e.target,msg=document.getElementById('formMsg'),btn=document.getElementById('sendBtn');
   const say=(t,c)=>{msg.textContent=t;msg.className='note full '+c};
